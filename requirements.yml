@@ -6,3 +6,4 @@ roles:
   - name: robertdebock.vault
 collections:
   - name: community.general
+  - name: ansible.posix
